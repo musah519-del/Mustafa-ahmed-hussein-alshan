@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصطفى احمد حسين علي الصحن</title>
+    <style>
+        :root { --primary: #1b5e20; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; background: #f4f4f4; text-align: center; }
+        header { background: var(--primary); color: white; padding: 40px 20px; }
+        
+        /* تنسيق الصورة الشخصية */
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%; /* لجعل الصورة دائرية */
+            border: 5px solid white;
+            object-fit: cover;
+            margin-bottom: 15px;
+            background-color: #ddd;
+        }
+
+        .container { max-width: 800px; margin: -30px auto 20px; background: white; padding: 30px; border-radius: 15px; shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h1 { margin: 10px 0; }
+        .info { color: #666; font-size: 1.2em; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="profile.jpg" alt="مصطفى احمد حسين" class="profile-img">
+    <h1>مصطفى احمد حسين علي الصحن</h1>
+    <p class="info">جامعة تكريت | كلية الزراعة</p>
+</header>
+
+<div class="container">
+    <h2>نبذة عني</h2>
+    <p>باحث أكاديمي في جامعة تكريت، مختص في العلوم الزراعية.</p>
+</div>
+
+</body>
+</html>
